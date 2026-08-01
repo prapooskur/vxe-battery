@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "VXE R1 Battery contributors"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Show the battery charge of VXE R1 SE mice in the system tray",
+        "EnabledByDefault": true,
+        "Icon": "battery",
+        "Id": "io.github.vxer1.battery",
+        "License": "MIT",
+        "Name": "VXE R1 Battery",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}
