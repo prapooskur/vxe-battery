@@ -1,0 +1,15 @@
+[package]
+name = "vxe-r1-battery"
+version = "0.1.0"
+edition = "2021"
+description = "Read the battery charge of a VXE R1 SE mouse"
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+libc = "0.2"
+rusb = { version = "0.9", features = ["vendored"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
